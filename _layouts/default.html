@@ -9,6 +9,12 @@
     <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
     <link rel="stylesheet" href="{{ "/assets/css/style.css" | relative_url }}">
     <meta name="google-site-verification" content="oq_6HQ5HB4XT8eM3gNU6u7V6XTylFeaa_QEyaBx6r2k" />
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MKDHCMMV"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
     {% seo %}
   </head>
   {% assign page_id = page.url | remove: '/' | remove: '.html' %}
