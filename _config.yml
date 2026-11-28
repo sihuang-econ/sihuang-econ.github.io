@@ -5,3 +5,4 @@ theme: jekyll-theme-minimal
 plugins:
   - jekyll-seo-tag
   - jekyll-feed
+  - jekyll-sitemap
